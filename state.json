@@ -19816,14 +19816,23 @@
       "url": "https://www.empik.com/autobiografia-czerwonego-powiesc-wierszem-wyd-3-carson-anne,p1853078233,ksiazka-p",
       "category": "",
       "firstSeen": "2026-11-27T21:15:33.575Z"
+    },
+    "p1827526883": {
+      "id": "p1827526883",
+      "title": "Marsjanin - Andy Weir",
+      "url": "https://www.empik.com/marsjanin-andy-weir,p1827526883,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-11-28T20:00:17.035Z"
+    },
+    "p1827522188": {
+      "id": "p1827522188",
+      "title": "Projekt Hail Mary - Weir Andy",
+      "url": "https://www.empik.com/projekt-hail-mary-weir-andy,p1827522188,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-11-28T20:00:17.035Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-20T13:10:20.077Z",
-      "total": 500,
-      "new": 39
-    },
     {
       "at": "2026-08-20T16:49:57.617Z",
       "total": 500,
@@ -20818,7 +20827,12 @@
       "at": "2026-11-27T21:15:33.575Z",
       "total": 185,
       "new": 7
+    },
+    {
+      "at": "2026-11-28T20:00:17.035Z",
+      "total": 173,
+      "new": 2
     }
   ],
-  "lastRun": "2026-11-27T21:15:33.575Z"
+  "lastRun": "2026-11-28T20:00:17.035Z"
 }
