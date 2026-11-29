@@ -19830,14 +19830,16 @@
       "url": "https://www.empik.com/projekt-hail-mary-weir-andy,p1827522188,ksiazka-p",
       "category": "",
       "firstSeen": "2026-11-28T20:00:17.035Z"
+    },
+    "p1842277351": {
+      "id": "p1842277351",
+      "title": "ANDRZEJ DRAGAN PORTRETY - Dragan Andrzej",
+      "url": "https://www.empik.com/portrety-dragan-andrzej,p1842277351,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-11-29T20:29:58.801Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-20T20:45:48.952Z",
-      "total": 500,
-      "new": 9
-    },
     {
       "at": "2026-08-21T13:10:22.489Z",
       "total": 498,
@@ -20832,7 +20834,12 @@
       "at": "2026-11-29T01:14:21.320Z",
       "total": 154,
       "new": 0
+    },
+    {
+      "at": "2026-11-29T20:29:58.801Z",
+      "total": 151,
+      "new": 1
     }
   ],
-  "lastRun": "2026-11-29T01:14:21.320Z"
+  "lastRun": "2026-11-29T20:29:58.801Z"
 }
