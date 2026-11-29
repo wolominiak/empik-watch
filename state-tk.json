@@ -33942,15 +33942,16 @@
       "url": "https://www.taniaksiazka.pl/odpowiedzialnosc-w-zarzadzaniu-od-csr-do-odpowiedzialnej-sztucznej-inteligencji-p-2565903.html",
       "category": "Biznes",
       "firstSeen": "2026-11-28T20:00:43.645Z"
+    },
+    "tk1488638": {
+      "id": "tk1488638",
+      "title": "Juventus, drużyna walecznych serc",
+      "url": "https://www.taniaksiazka.pl/juventus-druzyna-walecznych-serc-marcin-kalita-outlet-p-1488638.html",
+      "category": "Sport",
+      "firstSeen": "2026-11-29T01:14:39.498Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-20T16:51:02.242Z",
-      "total": 480,
-      "new": 0,
-      "failed": 0
-    },
     {
       "at": "2026-08-20T20:46:54.568Z",
       "total": 483,
@@ -35144,7 +35145,13 @@
       "total": 341,
       "new": 22,
       "failed": 0
+    },
+    {
+      "at": "2026-11-29T01:14:39.498Z",
+      "total": 336,
+      "new": 1,
+      "failed": 0
     }
   ],
-  "lastRun": "2026-11-28T20:00:43.645Z"
+  "lastRun": "2026-11-29T01:14:39.498Z"
 }
