@@ -19837,14 +19837,58 @@
       "url": "https://www.empik.com/portrety-dragan-andrzej,p1842277351,ksiazka-p",
       "category": "",
       "firstSeen": "2026-11-29T20:29:58.801Z"
+    },
+    "p1834039570": {
+      "id": "p1834039570",
+      "title": "Biała matrona - Madeja-Widórek Karolina",
+      "url": "https://www.empik.com/biala-matrona-madeja-widorek-karolina,p1834039570,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-01T01:59:58.924Z"
+    },
+    "p1826724141": {
+      "id": "p1826724141",
+      "title": "Opowiedz mi, Dziadku - Edycja Specjalna - Koprivova Monika",
+      "url": "https://www.empik.com/opowiedz-mi-dziadku-edycja-specjalna-koprivova-monika,p1826724141,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-01T01:59:58.924Z"
+    },
+    "p1826724211": {
+      "id": "p1826724211",
+      "title": "Opowiedz mi, Babciu - Edycja Specjalna - Koprivova Monika",
+      "url": "https://www.empik.com/opowiedz-mi-babciu-edycja-specjalna-koprivova-monika,p1826724211,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-01T01:59:58.924Z"
+    },
+    "p1859055243": {
+      "id": "p1859055243",
+      "title": "Bogowie Dziwnolasu - Rj Barker",
+      "url": "https://www.empik.com/bogowie-dziwnolasu-rj-barker,p1859055243,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-01T01:59:58.924Z"
+    },
+    "p1832300906": {
+      "id": "p1832300906",
+      "title": "Labirynt cieni - Reich Marta",
+      "url": "https://www.empik.com/labirynt-cieni-reich-marta,p1832300906,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-01T01:59:58.924Z"
+    },
+    "p1859042780": {
+      "id": "p1859042780",
+      "title": "Fortel kruka - Yoon Ha Lee",
+      "url": "https://www.empik.com/fortel-kruka-yoon-ha-lee,p1859042780,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-01T01:59:58.924Z"
+    },
+    "p1859051201": {
+      "id": "p1859051201",
+      "title": "Telemetria zbiegów / Zapaść systemu - Wells Martha",
+      "url": "https://www.empik.com/telemetria-zbiegow-zapasc-systemu-wells-martha,p1859051201,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-01T01:59:58.924Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-21T13:10:22.489Z",
-      "total": 498,
-      "new": 24
-    },
     {
       "at": "2026-08-21T16:50:22.818Z",
       "total": 497,
@@ -20839,7 +20883,12 @@
       "at": "2026-11-29T20:29:58.801Z",
       "total": 151,
       "new": 1
+    },
+    {
+      "at": "2026-12-01T01:59:58.924Z",
+      "total": 155,
+      "new": 7
     }
   ],
-  "lastRun": "2026-11-29T20:29:58.801Z"
+  "lastRun": "2026-12-01T01:59:58.924Z"
 }
