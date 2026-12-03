@@ -20054,14 +20054,79 @@
       "url": "https://www.empik.com/miedzy-wierszami-gabriele-sabrina,p1851160576,ksiazka-p",
       "category": "",
       "firstSeen": "2026-12-02T10:50:20.160Z"
+    },
+    "p1861851437": {
+      "id": "p1861851437",
+      "title": "Domek nad potokiem - Katarzyna Michalak",
+      "url": "https://www.empik.com/domek-nad-potokiem-katarzyna-michalak,p1861851437,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-03T15:02:17.895Z"
+    },
+    "p1826714719": {
+      "id": "p1826714719",
+      "title": "Bite pokolenie. Co działo się za zamkniętymi drzwiami naszych domów - Redzisz Monika",
+      "url": "https://www.empik.com/bite-pokolenie-co-dzialo-sie-za-zamknietymi-drzwiami-naszych-domow-redzisz-monika,p1826714719,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-03T15:02:17.895Z"
+    },
+    "p1820177110": {
+      "id": "p1820177110",
+      "title": "Dieta dla zdrowia psychicznego. Jak jeść, kiedy męczą cię: mgła mózgowa, natrętne myśli, depresja, ADHD, stany lękowe, bezsenność i wiele innych - DR Naidoo Uma",
+      "url": "https://www.empik.com/dieta-dla-zdrowia-psychicznego-jak-jesc-kiedy-mecza-cie-mgla-mozgowa-natretne-mysli-depresja-a-naidoo-uma,p1820177110,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-03T15:02:17.895Z"
+    },
+    "p1851203817": {
+      "id": "p1851203817",
+      "title": "Skok na Picassa - Patterson James, Roughan Howard",
+      "url": "https://www.empik.com/skok-na-picassa-patterson-james-roughan-howard,p1851203817,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-03T15:02:17.895Z"
+    },
+    "p1845837242": {
+      "id": "p1845837242",
+      "title": "Takie byłyśmy. Twarze kobiet.Tom 1 - Kawka Magdalena",
+      "url": "https://www.empik.com/takie-bylysmy-twarze-kobiet-tom-1-kawka-magdalena,p1845837242,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-03T15:02:17.895Z"
+    },
+    "p1856470487": {
+      "id": "p1856470487",
+      "title": "Chłopakiem być. O wychowaniu w świecie sprzecznych oczekiwań - Romanowska Krystyna, Droździak Paweł",
+      "url": "https://www.empik.com/chlopakiem-byc-o-wychowaniu-w-swiecie-sprzecznych-oczekiwan-romanowska-krystyna-drozdziak-pawel,p1856470487,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-03T15:02:17.895Z"
+    },
+    "p1858996819": {
+      "id": "p1858996819",
+      "title": "Krwawa historia wierzeń - Michał Waleszczyński-Lis",
+      "url": "https://www.empik.com/krwawa-historia-wierzen-michal-waleszczynski-lis,p1858996819,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-03T15:02:17.895Z"
+    },
+    "p1833929957": {
+      "id": "p1833929957",
+      "title": "Kapitan Majtas 2 w 1. Tom 7 i 8 - Pilkey Dav",
+      "url": "https://www.empik.com/kapitan-majtas-2-w-1-tom-7-i-8-pilkey-dav,p1833929957,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-03T15:02:17.895Z"
+    },
+    "p1824208302": {
+      "id": "p1824208302",
+      "title": "Asteriks i Latraviata. Asteriks. Tom 31 - Uderzo Albert",
+      "url": "https://www.empik.com/asteriks-i-latraviata-asteriks-tom-31-uderzo-albert,p1824208302,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-03T15:02:17.895Z"
+    },
+    "p1844045659": {
+      "id": "p1844045659",
+      "title": "Jak pokonać stres - Joy Langley",
+      "url": "https://www.empik.com/jak-pokonac-stres-joy-langley,p1844045659,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-03T15:02:17.895Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-21T20:40:31.017Z",
-      "total": 500,
-      "new": 5
-    },
     {
       "at": "2026-08-22T12:59:45.164Z",
       "total": 500,
@@ -21056,7 +21121,12 @@
       "at": "2026-12-02T10:50:20.160Z",
       "total": 170,
       "new": 24
+    },
+    {
+      "at": "2026-12-03T15:02:17.895Z",
+      "total": 170,
+      "new": 10
     }
   ],
-  "lastRun": "2026-12-02T10:50:20.160Z"
+  "lastRun": "2026-12-03T15:02:17.895Z"
 }
