@@ -20124,14 +20124,23 @@
       "url": "https://www.empik.com/jak-pokonac-stres-joy-langley,p1844045659,ksiazka-p",
       "category": "",
       "firstSeen": "2026-12-03T15:02:17.895Z"
+    },
+    "p1775623986": {
+      "id": "p1775623986",
+      "title": "Czy konie da się zrozumieć? Lena i Hector. Tom 2 - Socha Natasza",
+      "url": "https://www.empik.com/czy-konie-da-sie-zrozumiec-lena-i-hektor-tom-2-socha-natasza,p1775623986,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-04T08:56:15.405Z"
+    },
+    "p1862436785": {
+      "id": "p1862436785",
+      "title": "Żyjemy póki czas - Jenny Mustard",
+      "url": "https://www.empik.com/zyjemy-poki-czas-jenny-mustard,p1862436785,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-04T08:56:15.405Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-22T12:59:45.164Z",
-      "total": 500,
-      "new": 5
-    },
     {
       "at": "2026-08-22T16:39:53.792Z",
       "total": 500,
@@ -21126,7 +21135,12 @@
       "at": "2026-12-03T15:02:17.895Z",
       "total": 170,
       "new": 10
+    },
+    {
+      "at": "2026-12-04T08:56:15.405Z",
+      "total": 162,
+      "new": 2
     }
   ],
-  "lastRun": "2026-12-03T15:02:17.895Z"
+  "lastRun": "2026-12-04T08:56:15.405Z"
 }
