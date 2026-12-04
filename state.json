@@ -20138,14 +20138,30 @@
       "url": "https://www.empik.com/zyjemy-poki-czas-jenny-mustard,p1862436785,ksiazka-p",
       "category": "",
       "firstSeen": "2026-12-04T08:56:15.405Z"
+    },
+    "p1846021796": {
+      "id": "p1846021796",
+      "title": "Kuchnia podlaska. Polska kuchnia regionalna - Opracowanie zbiorowe",
+      "url": "https://www.empik.com/kuchnia-podlaska-polska-kuchnia-regionalna-opracowanie-zbiorowe,p1846021796,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-04T20:49:06.528Z"
+    },
+    "p1840075917": {
+      "id": "p1840075917",
+      "title": "Ace & Ember - Crew Kate",
+      "url": "https://www.empik.com/ace-ember-crew-kate,p1840075917,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-04T20:49:06.528Z"
+    },
+    "p1864130034": {
+      "id": "p1864130034",
+      "title": "Skrywane uczucia - Wolf Anna",
+      "url": "https://www.empik.com/skrywane-uczucia-wolf-anna,p1864130034,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-04T20:49:06.528Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-22T16:39:53.792Z",
-      "total": 500,
-      "new": 4
-    },
     {
       "at": "2026-08-22T20:39:05.680Z",
       "total": 500,
@@ -21140,7 +21156,12 @@
       "at": "2026-12-04T08:56:15.405Z",
       "total": 162,
       "new": 2
+    },
+    {
+      "at": "2026-12-04T20:49:06.528Z",
+      "total": 161,
+      "new": 3
     }
   ],
-  "lastRun": "2026-12-04T08:56:15.405Z"
+  "lastRun": "2026-12-04T20:49:06.528Z"
 }

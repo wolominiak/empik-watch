@@ -34887,15 +34887,16 @@
       "url": "https://www.taniaksiazka.pl/karabiny-wyborowe-i-varminty-p-2511264.html",
       "category": "Sport",
       "firstSeen": "2026-12-04T08:56:41.493Z"
+    },
+    "tk2567676": {
+      "id": "tk2567676",
+      "title": "I hate you, but I will marry you",
+      "url": "https://www.taniaksiazka.pl/i-hate-you-but-i-will-marry-you-p-2567676.html",
+      "category": "Literatura obyczajowa",
+      "firstSeen": "2026-12-04T20:49:34.789Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-22T16:40:49.362Z",
-      "total": 494,
-      "new": 0,
-      "failed": 0
-    },
     {
       "at": "2026-08-22T20:40:08.294Z",
       "total": 495,
@@ -36089,7 +36090,13 @@
       "total": 334,
       "new": 26,
       "failed": 0
+    },
+    {
+      "at": "2026-12-04T20:49:34.789Z",
+      "total": 329,
+      "new": 1,
+      "failed": 0
     }
   ],
-  "lastRun": "2026-12-04T08:56:41.493Z"
+  "lastRun": "2026-12-04T20:49:34.789Z"
 }
