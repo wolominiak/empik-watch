@@ -20159,14 +20159,86 @@
       "url": "https://www.empik.com/skrywane-uczucia-wolf-anna,p1864130034,ksiazka-p",
       "category": "",
       "firstSeen": "2026-12-04T20:49:06.528Z"
+    },
+    "p1840454257": {
+      "id": "p1840454257",
+      "title": "Modne historie. Od mini do bikini - Magdalena Pruszkiewicz",
+      "url": "https://www.empik.com/modne-historie-od-mini-do-bikini-magdalena-pruszkiewicz,p1840454257,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-08T01:58:21.038Z"
+    },
+    "p1827323569": {
+      "id": "p1827323569",
+      "title": "The Rainshadow orphans. Sieroty z Rainshadow. Tom 1 - Ishiguro Naomi",
+      "url": "https://www.empik.com/the-rainshadow-orphans-sieroty-z-rainshadow-tom-1-ishiguro-naomi,p1827323569,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-08T01:58:21.038Z"
+    },
+    "p1840067307": {
+      "id": "p1840067307",
+      "title": "Bezwładne serca - Urbaniec Karolina",
+      "url": "https://www.empik.com/bezwladne-serca-urbaniec-karolina,p1840067307,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-08T01:58:21.038Z"
+    },
+    "p1864179875": {
+      "id": "p1864179875",
+      "title": "Tajemnice modelek Dubaju - Eva Minge",
+      "url": "https://www.empik.com/tajemnice-modelek-dubaju-eva-minge,p1864179875,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-08T01:58:21.038Z"
+    },
+    "p1826912597": {
+      "id": "p1826912597",
+      "title": "Szarość miejskich mgieł - Świętek Edyta",
+      "url": "https://www.empik.com/szarosc-miejskich-mgiel-swietek-edyta,p1826912597,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-08T01:58:21.038Z"
+    },
+    "p1826907249": {
+      "id": "p1826907249",
+      "title": "Zrobiłam coś złego - Ellison J.T.",
+      "url": "https://www.empik.com/zrobilam-cos-zlego-ellison-j-t,p1826907249,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-08T01:58:21.038Z"
+    },
+    "p1864121221": {
+      "id": "p1864121221",
+      "title": "Córki Konstancina - Wanda Łysakowska",
+      "url": "https://www.empik.com/corki-konstancina-wanda-lysakowska,p1864121221,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-08T01:58:21.038Z"
+    },
+    "p1863321639": {
+      "id": "p1863321639",
+      "title": "Odporni po traumie. Jak reagować na silny stres - McDonald MaryCatherine",
+      "url": "https://www.empik.com/odporni-po-traumie-jak-reagowac-na-silny-stres-mcdonald-marycatherine,p1863321639,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-08T01:58:21.038Z"
+    },
+    "p1820177040": {
+      "id": "p1820177040",
+      "title": "Ballada o ciotce Matyldzie - Witkiewicz Magdalena",
+      "url": "https://www.empik.com/ballada-o-ciotce-matyldzie-witkiewicz-magdalena,p1820177040,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-08T01:58:21.038Z"
+    },
+    "p1820176768": {
+      "id": "p1820176768",
+      "title": "Dziadkowie do wynajęcia - Bizuk Agata",
+      "url": "https://www.empik.com/dziadkowie-do-wynajecia-bizuk-agata,p1820176768,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-08T01:58:21.038Z"
+    },
+    "p1864238293": {
+      "id": "p1864238293",
+      "title": "Maskarada. Świat Dysku Tom 18 - Pratchett Terry",
+      "url": "https://www.empik.com/maskarada-swiat-dysku-tom-18-pratchett-terry,p1864238293,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-08T01:58:21.038Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-23T16:42:27.458Z",
-      "total": 485,
-      "new": 0
-    },
     {
       "at": "2026-08-23T20:38:46.730Z",
       "total": 484,
@@ -21161,7 +21233,12 @@
       "at": "2026-12-06T20:29:21.201Z",
       "total": 138,
       "new": 0
+    },
+    {
+      "at": "2026-12-08T01:58:21.038Z",
+      "total": 144,
+      "new": 11
     }
   ],
-  "lastRun": "2026-12-06T20:29:21.201Z"
+  "lastRun": "2026-12-08T01:58:21.038Z"
 }
