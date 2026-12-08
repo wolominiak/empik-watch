@@ -20236,14 +20236,23 @@
       "url": "https://www.empik.com/maskarada-swiat-dysku-tom-18-pratchett-terry,p1864238293,ksiazka-p",
       "category": "",
       "firstSeen": "2026-12-08T01:58:21.038Z"
+    },
+    "p1826975453": {
+      "id": "p1826975453",
+      "title": "Winny zawsze jest mąż - C.L. Taylor",
+      "url": "https://www.empik.com/winny-zawsze-jest-maz-c-l-taylor,p1826975453,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-08T23:31:24.120Z"
+    },
+    "p1851385023": {
+      "id": "p1851385023",
+      "title": "Udowodnie ci, że mnie pragniesz - Lavenda Alexa",
+      "url": "https://www.empik.com/udowodnie-ci-ze-mnie-pragniesz-lavenda-alexa,p1851385023,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-08T23:31:24.120Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-23T20:38:46.730Z",
-      "total": 484,
-      "new": 0
-    },
     {
       "at": "2026-08-24T13:12:17.262Z",
       "total": 478,
@@ -21238,7 +21247,12 @@
       "at": "2026-12-08T01:58:21.038Z",
       "total": 144,
       "new": 11
+    },
+    {
+      "at": "2026-12-08T23:31:24.120Z",
+      "total": 145,
+      "new": 2
     }
   ],
-  "lastRun": "2026-12-08T01:58:21.038Z"
+  "lastRun": "2026-12-08T23:31:24.120Z"
 }
