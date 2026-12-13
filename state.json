@@ -20593,14 +20593,16 @@
       "url": "https://www.empik.com/jezus-niechrystus-nowe-wydanie-augustyniak-piotr,p1867130239,ksiazka-p",
       "category": "",
       "firstSeen": "2026-12-12T05:51:48.504Z"
+    },
+    "p1824188910": {
+      "id": "p1824188910",
+      "title": "Otchłań. Kubański kryzys rakietowy 1962 - Hastings Max",
+      "url": "https://www.empik.com/otchlan-kryzys-kubanski-1962-roku-hastings-max,p1824188910,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-13T04:23:49.453Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-24T20:47:34.315Z",
-      "total": 473,
-      "new": 0
-    },
     {
       "at": "2026-08-25T13:11:02.889Z",
       "total": 492,
@@ -21595,7 +21597,12 @@
       "at": "2026-12-12T05:51:48.504Z",
       "total": 178,
       "new": 27
+    },
+    {
+      "at": "2026-12-13T04:23:49.453Z",
+      "total": 173,
+      "new": 1
     }
   ],
-  "lastRun": "2026-12-12T05:51:48.504Z"
+  "lastRun": "2026-12-13T04:23:49.453Z"
 }

@@ -36168,15 +36168,93 @@
       "url": "https://www.taniaksiazka.pl/szkola-szermierki-wraz-z-ogolnym-objasnieniem-glownych-postaw-i-pozycji-dla-tej-sztuki-wlasciwych-p-2471389.html",
       "category": "Sport",
       "firstSeen": "2026-12-12T05:53:16.327Z"
+    },
+    "tk2568793": {
+      "id": "tk2568793",
+      "title": "Trąf, trąf, misia, bela. Marta Witecka. Tom 2",
+      "url": "https://www.taniaksiazka.pl/traf-traf-misia-bela-marta-witecka-tom-2-p-2568793.html",
+      "category": "Kryminał, sensacja, thriller",
+      "firstSeen": "2026-12-13T04:24:12.560Z"
+    },
+    "tk2568790": {
+      "id": "tk2568790",
+      "title": "Tajemnice Mille. Marta Witecka. Tom 3",
+      "url": "https://www.taniaksiazka.pl/tajemnice-mille-marta-witecka-tom-3-p-2568790.html",
+      "category": "Kryminał, sensacja, thriller",
+      "firstSeen": "2026-12-13T04:24:12.560Z"
+    },
+    "tk2568795": {
+      "id": "tk2568795",
+      "title": "Czas miłości. Kochankowie Burzy. Tom 1",
+      "url": "https://www.taniaksiazka.pl/czas-milosci-kochankowie-burzy-tom-1-p-2568795.html",
+      "category": "Literatura obyczajowa",
+      "firstSeen": "2026-12-13T04:24:12.560Z"
+    },
+    "tk2568791": {
+      "id": "tk2568791",
+      "title": "Twoja twarz należy do nas. O startupie, który odebrał nam prywatność",
+      "url": "https://www.taniaksiazka.pl/twoja-twarz-nalezy-do-nas-o-startupie-ktory-odebral-nam-prywatnosc-p-2568791.html",
+      "category": "Literatura faktu, reportaż",
+      "firstSeen": "2026-12-13T04:24:12.560Z"
+    },
+    "tk2568792": {
+      "id": "tk2568792",
+      "title": "Schody. Wspomnienia",
+      "url": "https://www.taniaksiazka.pl/schody-wspomnienia-p-2568792.html",
+      "category": "Biografie",
+      "firstSeen": "2026-12-13T04:24:12.560Z"
+    },
+    "tk1792586": {
+      "id": "tk1792586",
+      "title": "Żywienie człowieka a zdrowie publiczne. Żywienie człowieka. Tom 3",
+      "url": "https://www.taniaksiazka.pl/zywienie-czlowieka-a-zdrowie-publiczne-zywienie-czlowieka-tom-3-jan-gawecki-p-1792586.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-13T04:24:12.560Z"
+    },
+    "tk337634": {
+      "id": "tk337634",
+      "title": "Teorie osobowości",
+      "url": "https://www.taniaksiazka.pl/teorie-osobowosci-john-campbell-p-337634.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-13T04:24:12.560Z"
+    },
+    "tk2568794": {
+      "id": "tk2568794",
+      "title": "Strasznie słodkie akwarelki",
+      "url": "https://www.taniaksiazka.pl/strasznie-slodkie-akwarelki-p-2568794.html",
+      "category": "Poradniki",
+      "firstSeen": "2026-12-13T04:24:12.560Z"
+    },
+    "tk2568789": {
+      "id": "tk2568789",
+      "title": "220 splotów szydełkowych",
+      "url": "https://www.taniaksiazka.pl/220-splotow-szydelkowych-p-2568789.html",
+      "category": "Poradniki",
+      "firstSeen": "2026-12-13T04:24:12.560Z"
+    },
+    "tk2568788": {
+      "id": "tk2568788",
+      "title": "Rytm, który mnie uratował. Jak po czterdziestce odzyskać zdrowie, energię i spokój",
+      "url": "https://www.taniaksiazka.pl/rytm-ktory-mnie-uratowal-jak-po-czterdziestce-odzyskac-zdrowie-energie-i-spokoj-p-2568788.html",
+      "category": "Poradniki",
+      "firstSeen": "2026-12-13T04:24:12.560Z"
+    },
+    "tk1192874": {
+      "id": "tk1192874",
+      "title": "Biblia węzłów",
+      "url": "https://www.taniaksiazka.pl/biblia-wezlow-w-ii-outlet-p-1192874.html",
+      "category": "Sport",
+      "firstSeen": "2026-12-13T04:24:12.560Z"
+    },
+    "tk1689877": {
+      "id": "tk1689877",
+      "title": "Skoki przez przeszkody. Kontrola miejsca odbicia",
+      "url": "https://www.taniaksiazka.pl/skoki-przez-przeszkody-kontrola-miejsca-odbicia-jen-hamilton-marsden-p-1689877.html",
+      "category": "Sport",
+      "firstSeen": "2026-12-13T04:24:12.560Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-24T20:48:18.085Z",
-      "total": 455,
-      "new": 0,
-      "failed": 0
-    },
     {
       "at": "2026-08-25T13:12:53.796Z",
       "total": 490,
@@ -37370,7 +37448,13 @@
       "total": 352,
       "new": 46,
       "failed": 0
+    },
+    {
+      "at": "2026-12-13T04:24:12.560Z",
+      "total": 358,
+      "new": 12,
+      "failed": 0
     }
   ],
-  "lastRun": "2026-12-12T05:53:16.327Z"
+  "lastRun": "2026-12-13T04:24:12.560Z"
 }
