@@ -20600,14 +20600,30 @@
       "url": "https://www.empik.com/otchlan-kryzys-kubanski-1962-roku-hastings-max,p1824188910,ksiazka-p",
       "category": "",
       "firstSeen": "2026-12-13T04:23:49.453Z"
+    },
+    "p1840082874": {
+      "id": "p1840082874",
+      "title": "W cieniu żniw - Brynne Weaver",
+      "url": "https://www.empik.com/w-cieniu-zniw-brynne-weaver,p1840082874,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-14T03:45:45.506Z"
+    },
+    "p1820185784": {
+      "id": "p1820185784",
+      "title": "Wszystkie zbrodnie nauki. Morderstwa, oszustwa i inne podłości popełniane przez naukowców - Kean Sam",
+      "url": "https://www.empik.com/wszystkie-zbrodnie-nauki-morderstwa-oszustwa-i-kradzieze-popelniane-przez-naukowcow-kean-sam,p1820185784,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-14T03:45:45.506Z"
+    },
+    "p1840364194": {
+      "id": "p1840364194",
+      "title": "Umarłem, bo moja babcia nie żyje - Słojkowski Wiktor",
+      "url": "https://www.empik.com/umarlem-bo-moja-babcia-nie-zyje-slojkowski-wiktor,p1840364194,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-14T03:45:45.506Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-25T13:11:02.889Z",
-      "total": 492,
-      "new": 27
-    },
     {
       "at": "2026-08-25T16:54:26.351Z",
       "total": 492,
@@ -21602,7 +21618,12 @@
       "at": "2026-12-13T04:23:49.453Z",
       "total": 173,
       "new": 1
+    },
+    {
+      "at": "2026-12-14T03:45:45.506Z",
+      "total": 174,
+      "new": 3
     }
   ],
-  "lastRun": "2026-12-13T04:23:49.453Z"
+  "lastRun": "2026-12-14T03:45:45.506Z"
 }
