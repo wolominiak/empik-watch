@@ -36623,15 +36623,58 @@
       "url": "https://www.taniaksiazka.pl/grecja-dla-zeglarzy-tom-4-piotr-kasperaszek-p-1360308.html",
       "category": "Sport",
       "firstSeen": "2026-12-15T10:04:56.128Z"
+    },
+    "tk2569385": {
+      "id": "tk2569385",
+      "title": "Pałac tajemnic (Duże litery)",
+      "url": "https://www.taniaksiazka.pl/palac-tajemnic-duze-litery-p-2569385.html",
+      "category": "Kryminał, sensacja, thriller",
+      "firstSeen": "2026-12-16T05:57:04.429Z"
+    },
+    "tk2569384": {
+      "id": "tk2569384",
+      "title": "Śmierć kolekcjonera (Duże litery)",
+      "url": "https://www.taniaksiazka.pl/smierc-kolekcjonera-duze-litery-p-2569384.html",
+      "category": "Kryminał, sensacja, thriller",
+      "firstSeen": "2026-12-16T05:57:04.429Z"
+    },
+    "tk2569383": {
+      "id": "tk2569383",
+      "title": "Czas na miłość, czas na śmierć (Duże litery)",
+      "url": "https://www.taniaksiazka.pl/czas-na-milosc-czas-na-smierc-duze-litery-p-2569383.html",
+      "category": "Kryminał, sensacja, thriller",
+      "firstSeen": "2026-12-16T05:57:04.429Z"
+    },
+    "tk2569388": {
+      "id": "tk2569388",
+      "title": "Szkoła latania. Trylogia Szkoła Latania. Tom 1 (Duże litery)",
+      "url": "https://www.taniaksiazka.pl/szkola-latania-trylogia-szkola-latania-tom-1-duze-litery-p-2569388.html",
+      "category": "Literatura obyczajowa",
+      "firstSeen": "2026-12-16T05:57:04.429Z"
+    },
+    "tk2569387": {
+      "id": "tk2569387",
+      "title": "Blisko chmur. Trylogia Szkoła Latania. Tom 2 (Duże litery)",
+      "url": "https://www.taniaksiazka.pl/blisko-chmur-trylogia-szkola-latania-tom-2-duze-litery-p-2569387.html",
+      "category": "Literatura obyczajowa",
+      "firstSeen": "2026-12-16T05:57:04.429Z"
+    },
+    "tk2569386": {
+      "id": "tk2569386",
+      "title": "Szept wiatru. Trylogia Szkoła Latania. Tom 3 (Duże litery)",
+      "url": "https://www.taniaksiazka.pl/szept-wiatru-trylogia-szkola-latania-tom-3-duze-litery-p-2569386.html",
+      "category": "Literatura obyczajowa",
+      "firstSeen": "2026-12-16T05:57:04.429Z"
+    },
+    "tk412207": {
+      "id": "tk412207",
+      "title": "Leczenie w neurologii. Kompendium",
+      "url": "https://www.taniaksiazka.pl/leczenie-w-neurologii-kompendium-czlonkowscy-anna-i-andrzej-p-412207.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-16T05:57:04.429Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-25T20:46:20.987Z",
-      "total": 489,
-      "new": 1,
-      "failed": 0
-    },
     {
       "at": "2026-08-26T13:17:50.092Z",
       "total": 493,
@@ -37825,7 +37868,13 @@
       "total": 356,
       "new": 26,
       "failed": 0
+    },
+    {
+      "at": "2026-12-16T05:57:04.429Z",
+      "total": 350,
+      "new": 7,
+      "failed": 0
     }
   ],
-  "lastRun": "2026-12-15T10:04:56.128Z"
+  "lastRun": "2026-12-16T05:57:04.429Z"
 }

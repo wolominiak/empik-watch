@@ -20817,14 +20817,100 @@
       "url": "https://www.empik.com/opowiedz-mi-smoku-pilkey-dav,p1870978240,ksiazka-p",
       "category": "",
       "firstSeen": "2026-12-15T10:03:23.731Z"
+    },
+    "p1841989732": {
+      "id": "p1841989732",
+      "title": "Nie taka głupia - Martha Ackmann",
+      "url": "https://www.empik.com/nie-taka-glupia-martha-ackmann,p1841989732,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-16T05:56:08.656Z"
+    },
+    "p1871823974": {
+      "id": "p1871823974",
+      "title": "Głęboka woda - Marrs John",
+      "url": "https://www.empik.com/gleboka-woda-marrs-john,p1871823974,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-16T05:56:08.656Z"
+    },
+    "p1874426499": {
+      "id": "p1874426499",
+      "title": "Łańcuch pokarmowy - Borlik Piotr",
+      "url": "https://www.empik.com/lancuch-pokarmowy-borlik-piotr,p1874426499,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-16T05:56:08.656Z"
+    },
+    "p1838456881": {
+      "id": "p1838456881",
+      "title": "Dżins i diamenty - Keeland Vi, Ward Penelope",
+      "url": "https://www.empik.com/dzins-i-diamenty-keeland-vi-ward-penelope,p1838456881,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-16T05:56:08.656Z"
+    },
+    "p1856742658": {
+      "id": "p1856742658",
+      "title": "Przez ścianę - Karpacz-Oboładze Ewelina, Kuźniak Angelika",
+      "url": "https://www.empik.com/przez-sciane-karpacz-oboladze-ewelina-kuzniak-angelika,p1856742658,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-16T05:56:08.656Z"
+    },
+    "p1851185955": {
+      "id": "p1851185955",
+      "title": "101 wróżek i wszystko, co musisz o nich wiedzieć - Bogen van der Ruby, Helm Alexandra",
+      "url": "https://www.empik.com/101-wrozek-i-wszystko-co-musisz-o-nich-wiedziec-bogen-van-der-ruby-helm-alexandra,p1851185955,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-16T05:56:08.656Z"
+    },
+    "p1766984991": {
+      "id": "p1766984991",
+      "title": "Półświatek PRL. Cinkciarze, mewki i szulerzy - Potkaj Tomasz",
+      "url": "https://www.empik.com/polswiatek-prl-potkaj-tomasz,p1766984991,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-16T05:56:08.656Z"
+    },
+    "p1867153212": {
+      "id": "p1867153212",
+      "title": "Korea. Fascynująca podróż po kraju k-popowych idoli - Bohnke Christin, Pauluth Josephine",
+      "url": "https://www.empik.com/korea-fascynujaca-podroz-po-kraju-k-popowych-idoli-bohnke-christin-pauluth-josephine,p1867153212,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-16T05:56:08.656Z"
+    },
+    "p1871797244": {
+      "id": "p1871797244",
+      "title": "Voldemort. Mroczne dziedzictwo najokrutniejszego czarnoksiężnika XX wieku - Candido-Beecher Grace",
+      "url": "https://www.empik.com/voldemort-mroczne-dziedzictwo-najokrutniejszego-czarnoksieznika-xx-wieku-candido-beecher-grace,p1871797244,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-16T05:56:08.656Z"
+    },
+    "p1871816248": {
+      "id": "p1871816248",
+      "title": "Cozy Capybara. Urocza i relaksująca kolorowanka - Coco Wyo",
+      "url": "https://www.empik.com/cozy-capybara-urocza-i-relaksujaca-kolorowanka-coco-wyo,p1871816248,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-16T05:56:08.656Z"
+    },
+    "p1868555426": {
+      "id": "p1868555426",
+      "title": "Outsider - King Stephen",
+      "url": "https://www.empik.com/outsider-king-stephen,p1868555426,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-16T05:56:08.656Z"
+    },
+    "p1867135836": {
+      "id": "p1867135836",
+      "title": "Pani Prudencja ratuje świat - Bednarek Justyna",
+      "url": "https://www.empik.com/pani-prudencja-ratuje-swiat-bednarek-justyna,p1867135836,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-16T05:56:08.656Z"
+    },
+    "p1875475836": {
+      "id": "p1875475836",
+      "title": "Teksas ma to wszystko - Owczarski Artur",
+      "url": "https://www.empik.com/teksas-ma-to-wszystko-owczarski-artur,p1875475836,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-16T05:56:08.656Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-25T20:45:18.653Z",
-      "total": 499,
-      "new": 7
-    },
     {
       "at": "2026-08-26T13:16:05.502Z",
       "total": 497,
@@ -21819,7 +21905,12 @@
       "at": "2026-12-15T10:03:23.731Z",
       "total": 201,
       "new": 28
+    },
+    {
+      "at": "2026-12-16T05:56:08.656Z",
+      "total": 212,
+      "new": 13
     }
   ],
-  "lastRun": "2026-12-15T10:03:23.731Z"
+  "lastRun": "2026-12-16T05:56:08.656Z"
 }
