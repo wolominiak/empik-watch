@@ -21048,14 +21048,72 @@
       "url": "https://www.empik.com/britt-marie-tu-byla-backman-fredrik,p1842189889,ksiazka-p",
       "category": "",
       "firstSeen": "2026-12-17T17:54:49.516Z"
+    },
+    "p1876768742": {
+      "id": "p1876768742",
+      "title": "Uran. Paradoks Cnót - Gostyński Mateusz",
+      "url": "https://www.empik.com/uran-paradoks-cnot-gostynski-mateusz,p1876768742,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-18T17:42:35.889Z"
+    },
+    "p1876762526": {
+      "id": "p1876762526",
+      "title": "Neptun. Paradoks Cnót - P.K. Farion",
+      "url": "https://www.empik.com/neptun-paradoks-cnot-p-k-farion,p1876762526,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-18T17:42:35.889Z"
+    },
+    "p1875456433": {
+      "id": "p1875456433",
+      "title": "Adrenalina - Lipińska Kasia",
+      "url": "https://www.empik.com/adrenalina-lipinska-kasia,p1875456433,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-18T17:42:35.889Z"
+    },
+    "p1874364010": {
+      "id": "p1874364010",
+      "title": "Pansies. Tom 1 - Crescendo Ola",
+      "url": "https://www.empik.com/pansies-crescendo-ola,p1874364010,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-18T17:42:35.889Z"
+    },
+    "p1824214039": {
+      "id": "p1824214039",
+      "title": "Ja i Mille, tom 1. Na pełnej petardzie - Anne Sofie Hammer",
+      "url": "https://www.empik.com/ja-i-mille-na-pelnej-petardzie-anne-sofie-hammer,p1824214039,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-18T17:42:35.889Z"
+    },
+    "p1874407050": {
+      "id": "p1874407050",
+      "title": "Cozy Season. Urocza i relaksująca kolorowanka - Coco Wyo",
+      "url": "https://www.empik.com/cozy-season-urocza-i-relaksujaca-kolorowanka-coco-wyo,p1874407050,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-18T17:42:35.889Z"
+    },
+    "p1875356878": {
+      "id": "p1875356878",
+      "title": "Spal stóg siana. Jak randkować z sensownymi mężczyznami - Young Jennie",
+      "url": "https://www.empik.com/spal-stog-siana-jak-randkowac-z-sensownymi-mezczyznami-young-jennie,p1875356878,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-18T17:42:35.889Z"
+    },
+    "p1824188804": {
+      "id": "p1824188804",
+      "title": "Zbrodnie lekarzy dusz. Błędy psychiatrów i psychologów, za które zapłacili pacjenci - Kaczanowska Jagna",
+      "url": "https://www.empik.com/zbrodnie-lekarzy-dusz-kaczanowska-jagna,p1824188804,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-18T17:42:35.889Z"
+    },
+    "p1875320208": {
+      "id": "p1875320208",
+      "title": "Nocą jest cicho w Teheranie - Bazyar Shida",
+      "url": "https://www.empik.com/noca-jest-cicho-w-teheranie-bazyar-shida,p1875320208,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-18T17:42:35.889Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-26T23:31:43.528Z",
-      "total": 496,
-      "new": 1
-    },
     {
       "at": "2026-08-27T22:15:29.221Z",
       "total": 500,
@@ -22050,7 +22108,12 @@
       "at": "2026-12-17T23:37:43.904Z",
       "total": 225,
       "new": 0
+    },
+    {
+      "at": "2026-12-18T17:42:35.889Z",
+      "total": 234,
+      "new": 9
     }
   ],
-  "lastRun": "2026-12-17T23:37:43.904Z"
+  "lastRun": "2026-12-18T17:42:35.889Z"
 }
