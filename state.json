@@ -21111,14 +21111,65 @@
       "url": "https://www.empik.com/noca-jest-cicho-w-teheranie-bazyar-shida,p1875320208,ksiazka-p",
       "category": "",
       "firstSeen": "2026-12-18T17:42:35.889Z"
+    },
+    "p1878120405": {
+      "id": "p1878120405",
+      "title": "Burza nad Wiedniem - Paulina Rabczak",
+      "url": "https://www.empik.com/burza-nad-wiedniem-paulina-rabczak,p1878120405,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-19T23:00:13.532Z"
+    },
+    "p1878109165": {
+      "id": "p1878109165",
+      "title": "Kochanka - Slater K.L.",
+      "url": "https://www.empik.com/kochanka-slater-k-l,p1878109165,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-19T23:00:13.532Z"
+    },
+    "p1874227366": {
+      "id": "p1874227366",
+      "title": "Spazm - Cook Robin",
+      "url": "https://www.empik.com/spazm-cook-robin,p1874227366,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-19T23:00:13.532Z"
+    },
+    "p1878236195": {
+      "id": "p1878236195",
+      "title": "Włoskie kino, gwiazdy i skandale - Fallaci Oriana",
+      "url": "https://www.empik.com/wloskie-kino-gwiazdy-i-skandale-fallaci-oriana,p1878236195,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-19T23:00:13.532Z"
+    },
+    "p1867160036": {
+      "id": "p1867160036",
+      "title": "Boże, zapytaj ich dlaczego. Wojenne grzechy pogrzebane w świętokrzyskim lesie – reportaż śledczy - Łukawski Jacek",
+      "url": "https://www.empik.com/boze-zapytaj-ich-dlaczego-wojenne-grzechy-pogrzebane-w-swietokrzyskim-lesie-reportaz-sledczy-lukawski-jacek,p1867160036,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-19T23:00:13.532Z"
+    },
+    "p1878237787": {
+      "id": "p1878237787",
+      "title": "Dumbledore. Życie i kłamstwa najsłynniejszego dyrektora Hogwartu (nieoficjalne śledztwo) (barwione brzegi) - Irvin Khaytman",
+      "url": "https://www.empik.com/dumbledore-zycie-i-klamstwa-najslynniejszego-dyrektora-hogwartu-nieoficjalne-sledztwo-barwione-b-irvin-khaytman,p1878237787,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-19T23:00:13.532Z"
+    },
+    "p1826918342": {
+      "id": "p1826918342",
+      "title": "Trzecia Rzesza snów - Beradt Charlotte",
+      "url": "https://www.empik.com/trzecia-rzesza-snow-beradt-charlotte,p1826918342,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-19T23:00:13.532Z"
+    },
+    "p1868624841": {
+      "id": "p1868624841",
+      "title": "Mężczyźni są z Marsa, kobiety z Wenus wyd. 2027 - Gray John",
+      "url": "https://www.empik.com/mezczyzni-sa-z-marsa-kobiety-z-wenus-wyd-2027-gray-john,p1868624841,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-19T23:00:13.532Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-28T22:18:50.402Z",
-      "total": 500,
-      "new": 13
-    },
     {
       "at": "2026-08-29T16:42:43.890Z",
       "total": 500,
@@ -22113,7 +22164,12 @@
       "at": "2026-12-18T23:41:53.369Z",
       "total": 234,
       "new": 0
+    },
+    {
+      "at": "2026-12-19T23:00:13.532Z",
+      "total": 237,
+      "new": 8
     }
   ],
-  "lastRun": "2026-12-18T23:41:53.369Z"
+  "lastRun": "2026-12-19T23:00:13.532Z"
 }
