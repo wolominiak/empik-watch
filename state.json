@@ -21594,14 +21594,44 @@
       "url": "https://www.empik.com/zbrodnia-za-zbrodnie-cavanagh-steve,p1827331586,ksiazka-p",
       "category": "",
       "firstSeen": "2026-12-22T19:18:19.694Z"
+    },
+    "p1875482474": {
+      "id": "p1875482474",
+      "title": "Inteligencja żywieniowa. Co nauka mówi o tym, jak jedzenie odżywia i szkodzi - Belluz Julia, Hall Kevin",
+      "url": "https://www.empik.com/inteligencja-zywieniowa-co-nauka-mowi-o-tym-jak-jedzenie-odzywia-i-szkodzi-belluz-julia-hall-kevin,p1875482474,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-23T18:58:37.921Z"
+    },
+    "p1840154913": {
+      "id": "p1840154913",
+      "title": "Dom, który mnie obserwuje - Jessica Foks",
+      "url": "https://www.empik.com/dom-ktory-mnie-obserwuje-jessica-foks,p1840154913,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-23T18:58:37.921Z"
+    },
+    "p1840149948": {
+      "id": "p1840149948",
+      "title": "Veiled Darkness - Weronika Plota",
+      "url": "https://www.empik.com/veiled-darkness-weronika-plota,p1840149948,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-23T18:58:37.921Z"
+    },
+    "p1875640449": {
+      "id": "p1875640449",
+      "title": "Włoski 2 w 1. Kurs i notatnik - Wąsowicz Wojciech",
+      "url": "https://www.empik.com/wloski-2-w-1-kurs-i-notatnik-ewa-norman,p1875640449,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-23T18:58:37.921Z"
+    },
+    "p1840160552": {
+      "id": "p1840160552",
+      "title": "Promise me - Sara Cate",
+      "url": "https://www.empik.com/promise-me-sara-cate,p1840160552,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-23T18:58:37.921Z"
     }
   },
   "log": [
-    {
-      "at": "2026-08-31T23:50:58.050Z",
-      "total": 500,
-      "new": 13
-    },
     {
       "at": "2026-09-01T16:39:28.681Z",
       "total": 500,
@@ -22596,7 +22626,12 @@
       "at": "2026-12-23T00:28:37.072Z",
       "total": 296,
       "new": 0
+    },
+    {
+      "at": "2026-12-23T18:58:37.921Z",
+      "total": 298,
+      "new": 5
     }
   ],
-  "lastRun": "2026-12-23T00:28:37.072Z"
+  "lastRun": "2026-12-23T18:58:37.921Z"
 }
