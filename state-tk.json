@@ -42790,15 +42790,58 @@
       "url": "https://www.taniaksiazka.pl/snowboard-cwiczenia-dla-poczatkujacych-piotr-kunysz-p-1303100.html",
       "category": "Sport",
       "firstSeen": "2026-12-25T18:43:02.852Z"
+    },
+    "tk764522": {
+      "id": "tk764522",
+      "title": "Arteterapia w działaniu. Propozycje warsztatów i działań arteterapeutycznych",
+      "url": "https://www.taniaksiazka.pl/arteterapia-w-dzialaniu-propozycje-warsztatow-i-dzialan-arteterapeutycznych-anna-glinska-lachowicz-p-764522.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-26T17:40:07.724Z"
+    },
+    "tk769973": {
+      "id": "tk769973",
+      "title": "ABC GeoGebry. Poradnik dla początkujących",
+      "url": "https://www.taniaksiazka.pl/abc-geogebry-poradnik-dla-poczatkujacych-katarzyna-winkowska-nowak-p-769973.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-26T17:40:07.724Z"
+    },
+    "tk306571": {
+      "id": "tk306571",
+      "title": "Całki. Metody rozwiązywania zadań",
+      "url": "https://www.taniaksiazka.pl/calki-metody-rozwiazywania-zadan-cezary-obczynski-p-306571.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-26T17:40:07.724Z"
+    },
+    "tk1059153": {
+      "id": "tk1059153",
+      "title": "Zarządzanie ryzykiem",
+      "url": "https://www.taniaksiazka.pl/zarzadzanie-ryzykiem-krzysztof-jajuga-p-1059153.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-26T17:40:07.724Z"
+    },
+    "tk1060820": {
+      "id": "tk1060820",
+      "title": "Kultura języka polskiego. Wymowa, ortografia, interpunkcja",
+      "url": "https://www.taniaksiazka.pl/kultura-jezyka-polskiego-wymowa-ortografia-interpunkcja-tomasz-karpowicz-p-1060820.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-26T17:40:07.724Z"
+    },
+    "tk1061907": {
+      "id": "tk1061907",
+      "title": "Użytkowe betony konstrukcyjne. Modele kształtowania struktury i właściwości",
+      "url": "https://www.taniaksiazka.pl/uzytkowe-betony-konstrukcyjne-modele-ksztaltowania-struktury-i-wlasciwosci-aleksander-switonski-p-1061907.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-26T17:40:07.724Z"
+    },
+    "tk516886": {
+      "id": "tk516886",
+      "title": "Atlas cytologii psów i kotów",
+      "url": "https://www.taniaksiazka.pl/atlas-cytologii-psow-i-kotow-rafal-sapierzynski-p-516886.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-26T17:40:07.724Z"
     }
   },
   "log": [
-    {
-      "at": "2026-09-03T22:39:29.504Z",
-      "total": 483,
-      "new": 7,
-      "failed": 0
-    },
     {
       "at": "2026-09-04T22:22:37.521Z",
       "total": 492,
@@ -43992,7 +44035,13 @@
       "total": 378,
       "new": 0,
       "failed": 0
+    },
+    {
+      "at": "2026-12-26T17:40:07.724Z",
+      "total": 363,
+      "new": 7,
+      "failed": 0
     }
   ],
-  "lastRun": "2026-12-25T23:58:57.782Z"
+  "lastRun": "2026-12-26T17:40:07.724Z"
 }
