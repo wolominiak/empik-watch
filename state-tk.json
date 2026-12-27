@@ -42839,15 +42839,65 @@
       "url": "https://www.taniaksiazka.pl/atlas-cytologii-psow-i-kotow-rafal-sapierzynski-p-516886.html",
       "category": "Podręczniki akademickie",
       "firstSeen": "2026-12-26T17:40:07.724Z"
+    },
+    "tk748502": {
+      "id": "tk748502",
+      "title": "Excel 2016 VBA i makra",
+      "url": "https://www.taniaksiazka.pl/excel-2016-vba-i-makra-bill-jelen-p-748502.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-27T18:03:23.746Z"
+    },
+    "tk560728": {
+      "id": "tk560728",
+      "title": "Integracja sensoryczna. Skuteczne strategie w terapii dzieci i nastolatków",
+      "url": "https://www.taniaksiazka.pl/integracja-sensoryczna-skuteczne-strategie-w-terapii-dzieci-i-nastolatkow-lindsey-biel-p-560728.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-27T18:03:23.746Z"
+    },
+    "tk1978141": {
+      "id": "tk1978141",
+      "title": "Atlas okulistyki psa i kota",
+      "url": "https://www.taniaksiazka.pl/atlas-okulistyki-psa-i-kota-javier-esteban-martin-p-1978141.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-27T18:03:23.746Z"
+    },
+    "tk42132": {
+      "id": "tk42132",
+      "title": "Wstęp do archeologii",
+      "url": "https://www.taniaksiazka.pl/wstep-do-archeologii-dorota-lawecka-p-42132.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-27T18:03:23.746Z"
+    },
+    "tk1143748": {
+      "id": "tk1143748",
+      "title": "Bayern monachium sztuczki i triki piłkarzy",
+      "url": "https://www.taniaksiazka.pl/bayern-monachium-sztuczki-i-triki-pilkarzy-tomasz-bochenski-outlet-p-1143748.html",
+      "category": "Sport",
+      "firstSeen": "2026-12-27T18:03:23.746Z"
+    },
+    "tk1194763": {
+      "id": "tk1194763",
+      "title": "Narciarstwo alpejskie",
+      "url": "https://www.taniaksiazka.pl/narciarstwo-alpejskie-od-amatorow-do-zawodowcow-marcin-szafranski-outlet-p-1194763.html",
+      "category": "Sport",
+      "firstSeen": "2026-12-27T18:03:23.746Z"
+    },
+    "tk1202516": {
+      "id": "tk1202516",
+      "title": "Dawid Janczyk. Moja spowiedź",
+      "url": "https://www.taniaksiazka.pl/dawid-janczyk-moja-spowiedz-piotr-dobrowolski-outlet-p-1202516.html",
+      "category": "Sport",
+      "firstSeen": "2026-12-27T18:03:23.746Z"
+    },
+    "tk1221618": {
+      "id": "tk1221618",
+      "title": "Wielkie walki Zbigniewa Pietrzykowskiego",
+      "url": "https://www.taniaksiazka.pl/wielkie-walki-zbigniewa-pietrzykowskiego-jerzy-a-kulesza-p-1221618.html",
+      "category": "Sport",
+      "firstSeen": "2026-12-27T18:03:23.746Z"
     }
   },
   "log": [
-    {
-      "at": "2026-09-05T15:14:07.089Z",
-      "total": 502,
-      "new": 53,
-      "failed": 0
-    },
     {
       "at": "2026-09-05T18:18:33.896Z",
       "total": 502,
@@ -44041,7 +44091,13 @@
       "total": 363,
       "new": 0,
       "failed": 0
+    },
+    {
+      "at": "2026-12-27T18:03:23.746Z",
+      "total": 371,
+      "new": 8,
+      "failed": 0
     }
   ],
-  "lastRun": "2026-12-26T23:40:02.382Z"
+  "lastRun": "2026-12-27T18:03:23.746Z"
 }
