@@ -42895,15 +42895,37 @@
       "url": "https://www.taniaksiazka.pl/wielkie-walki-zbigniewa-pietrzykowskiego-jerzy-a-kulesza-p-1221618.html",
       "category": "Sport",
       "firstSeen": "2026-12-27T18:03:23.746Z"
+    },
+    "tk1700455": {
+      "id": "tk1700455",
+      "title": "Jakościowe metody badań społecznych. Podejście aplikacyjne",
+      "url": "https://www.taniaksiazka.pl/jakosciowe-metody-badan-spolecznych-podejscie-aplikacyjne-dominika-maison-p-1700455.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-28T22:27:45.782Z"
+    },
+    "tk498074": {
+      "id": "tk498074",
+      "title": "Psychologia starzenia się i starości",
+      "url": "https://www.taniaksiazka.pl/psychologia-starzenia-sie-i-starosci-stanislawa-steuden-p-498074.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-28T22:27:45.782Z"
+    },
+    "tk1590089": {
+      "id": "tk1590089",
+      "title": "Analiza danych behawioralnych przy użyciu języków R i Python",
+      "url": "https://www.taniaksiazka.pl/analiza-danych-behawioralnych-przy-uzyciu-jezykow-r-i-python-florent-buisson-p-1590089.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-28T22:27:45.782Z"
+    },
+    "tk1596817": {
+      "id": "tk1596817",
+      "title": "Pracownia urządzeń techniki komputerowej dla uczniów i studentów. Część 1",
+      "url": "https://www.taniaksiazka.pl/pracownia-urzadzen-techniki-komputerowej-dla-uczniow-i-studentow-czesc-1-jerzy-kluczewski-p-1596817.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-28T22:27:45.782Z"
     }
   },
   "log": [
-    {
-      "at": "2026-09-05T22:03:49.222Z",
-      "total": 502,
-      "new": 0,
-      "failed": 0
-    },
     {
       "at": "2026-09-06T15:29:07.315Z",
       "total": 519,
@@ -44097,7 +44119,13 @@
       "total": 371,
       "new": 0,
       "failed": 0
+    },
+    {
+      "at": "2026-12-28T22:27:45.782Z",
+      "total": 365,
+      "new": 4,
+      "failed": 0
     }
   ],
-  "lastRun": "2026-12-27T23:51:49.026Z"
+  "lastRun": "2026-12-28T22:27:45.782Z"
 }
