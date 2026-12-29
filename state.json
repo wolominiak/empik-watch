@@ -21741,14 +21741,58 @@
       "url": "https://www.empik.com/lamiglowki-dla-seniorow-poziom-trudnosci-sredni-opracowanie-zbiorowe,p1875635553,ksiazka-p",
       "category": "",
       "firstSeen": "2026-12-28T22:26:33.663Z"
+    },
+    "p1838446787": {
+      "id": "p1838446787",
+      "title": "Ładunek. Siła przyciągania i zagadka równowagi Wszechświata - Close Frank",
+      "url": "https://www.empik.com/ladunek-sila-przyciagania-i-zagadka-rownowagi-wszechswiata-close-frank,p1838446787,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-29T19:56:24.062Z"
+    },
+    "p1851215672": {
+      "id": "p1851215672",
+      "title": "Lights Out. Oficjalna kolorwanka - Allen Navessa",
+      "url": "https://www.empik.com/lights-out-oficjalna-kolorwanka-allen-navessa,p1851215672,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-29T19:56:24.062Z"
+    },
+    "p1879028450": {
+      "id": "p1879028450",
+      "title": "Wesela i skandale - Julia Kubicka",
+      "url": "https://www.empik.com/wesela-i-skandale-julia-kubicka,p1879028450,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-29T19:56:24.062Z"
+    },
+    "p1879036848": {
+      "id": "p1879036848",
+      "title": "Savor It - Tarah Dewitt",
+      "url": "https://www.empik.com/savor-it-tarah-dewitt,p1879036848,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-29T19:56:24.062Z"
+    },
+    "p1879011618": {
+      "id": "p1879011618",
+      "title": "Cienie wyryte ze złota - Kemmerer Brigid",
+      "url": "https://www.empik.com/cienie-wyryte-ze-zlota-kemmerer-brigid,p1879011618,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-29T19:56:24.062Z"
+    },
+    "p1879033151": {
+      "id": "p1879033151",
+      "title": "Nigdy albo zawsze - Karolina Żynda",
+      "url": "https://www.empik.com/nigdy-albo-zawsze-karolina-zynda,p1879033151,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-29T19:56:24.062Z"
+    },
+    "p1770632101": {
+      "id": "p1770632101",
+      "title": "Krótki spacer przez szeroki świat - Westerbeke Douglas",
+      "url": "https://www.empik.com/krotki-spacer-przez-szeroki-swiat-westerbeke-douglas,p1770632101,ksiazka-p",
+      "category": "",
+      "firstSeen": "2026-12-29T19:56:24.062Z"
     }
   },
   "log": [
-    {
-      "at": "2026-09-06T15:27:38.054Z",
-      "total": 500,
-      "new": 19
-    },
     {
       "at": "2026-09-06T18:17:08.515Z",
       "total": 500,
@@ -22743,7 +22787,12 @@
       "at": "2026-12-28T22:26:33.663Z",
       "total": 313,
       "new": 15
+    },
+    {
+      "at": "2026-12-29T19:56:24.062Z",
+      "total": 318,
+      "new": 7
     }
   ],
-  "lastRun": "2026-12-28T22:26:33.663Z"
+  "lastRun": "2026-12-29T19:56:24.062Z"
 }
