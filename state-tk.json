@@ -43077,15 +43077,58 @@
       "url": "https://www.taniaksiazka.pl/historia-mundiali-tom-2-1978-8211-2022-leszek-jarosz-p-1806995.html",
       "category": "Sport",
       "firstSeen": "2026-12-30T19:30:42.324Z"
+    },
+    "tk2570830": {
+      "id": "tk2570830",
+      "title": "Jesień, by Ci wybaczyć. Pory roku",
+      "url": "https://www.taniaksiazka.pl/jesien-by-ci-wybaczyc-pory-roku-p-2570830.html",
+      "category": "Literatura obyczajowa",
+      "firstSeen": "2026-12-31T19:49:53.304Z"
+    },
+    "tk2570828": {
+      "id": "tk2570828",
+      "title": "Ziemianie z podkarpackich dworów. Tom 3",
+      "url": "https://www.taniaksiazka.pl/ziemianie-z-podkarpackich-dworow-tom-3-p-2570828.html",
+      "category": "Historia",
+      "firstSeen": "2026-12-31T19:49:53.304Z"
+    },
+    "tk2570831": {
+      "id": "tk2570831",
+      "title": "Myśl społeczna braci czeskich w Republice Czeskiej",
+      "url": "https://www.taniaksiazka.pl/mysl-spoleczna-braci-czeskich-w-republice-czeskiej-p-2570831.html",
+      "category": "Religia",
+      "firstSeen": "2026-12-31T19:49:53.304Z"
+    },
+    "tk973984": {
+      "id": "tk973984",
+      "title": "Zarządzanie kompetencjami. Teoria i praktyka",
+      "url": "https://www.taniaksiazka.pl/zarzadzanie-kompetencjami-teoria-i-praktyka-tadeusz-oleksyn-p-973984.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2026-12-31T19:49:53.304Z"
+    },
+    "tk1855174": {
+      "id": "tk1855174",
+      "title": "Żeglowanie bez stresu. 101 porad",
+      "url": "https://www.taniaksiazka.pl/zeglowanie-bez-stresu-101-porad-duncan-wells-p-1855174.html",
+      "category": "Sport",
+      "firstSeen": "2026-12-31T19:49:53.304Z"
+    },
+    "tk2438284": {
+      "id": "tk2438284",
+      "title": "Medytacja. Odkryj swój sposób na uspokojenie umysłu i ciała",
+      "url": "https://www.taniaksiazka.pl/medytacja-odkryj-swoj-sposob-na-uspokojenie-umyslu-i-ciala-p-2438284.html",
+      "category": "Sport",
+      "firstSeen": "2026-12-31T19:49:53.304Z"
+    },
+    "tk2274603": {
+      "id": "tk2274603",
+      "title": "Żeglarz jachtowy. Podręcznik przygotowujący do egzaminu. Książki dla żeglarzy",
+      "url": "https://www.taniaksiazka.pl/zeglarz-jachtowy-wyd-17-p-2274603.html",
+      "category": "Sport",
+      "firstSeen": "2026-12-31T19:49:53.304Z"
     }
   },
   "log": [
-    {
-      "at": "2026-09-07T22:51:06.233Z",
-      "total": 510,
-      "new": 4,
-      "failed": 0
-    },
     {
       "at": "2026-09-08T16:39:16.694Z",
       "total": 512,
@@ -44279,7 +44322,13 @@
       "total": 382,
       "new": 0,
       "failed": 0
+    },
+    {
+      "at": "2026-12-31T19:49:53.304Z",
+      "total": 385,
+      "new": 7,
+      "failed": 0
     }
   ],
-  "lastRun": "2026-12-31T01:02:00.937Z"
+  "lastRun": "2026-12-31T19:49:53.304Z"
 }
