@@ -21797,14 +21797,51 @@
       "url": "https://www.empik.com/co-ja-mam-w-koncu-jesc-naukowe-spojrzenie-na-zdrowe-odzywianie-rusek-malgorzata,p1878863148,ksiazka-p",
       "category": "",
       "firstSeen": "2026-12-30T19:30:06.991Z"
+    },
+    "p1858967561": {
+      "id": "p1858967561",
+      "title": "Rodzina Corleone - Puzo Mario, Falco Edward",
+      "url": "https://www.empik.com/rodzina-corleone-puzo-mario-falco-edward,p1858967561,ksiazka-p",
+      "category": "",
+      "firstSeen": "2027-01-01T19:50:46.417Z"
+    },
+    "p1858929862": {
+      "id": "p1858929862",
+      "title": "Dom ciszy - Carrisi Donato",
+      "url": "https://www.empik.com/dom-ciszy-carrisi-donato,p1858929862,ksiazka-p",
+      "category": "",
+      "firstSeen": "2027-01-01T19:50:46.417Z"
+    },
+    "p1858952772": {
+      "id": "p1858952772",
+      "title": "Dom orchidei - Riley Lucinda",
+      "url": "https://www.empik.com/dom-orchidei-riley-lucinda,p1858952772,ksiazka-p",
+      "category": "",
+      "firstSeen": "2027-01-01T19:50:46.417Z"
+    },
+    "p1820958816": {
+      "id": "p1820958816",
+      "title": "Tancerz - Mossakowski Paweł",
+      "url": "https://www.empik.com/tancerz-mossakowski-pawel,p1820958816,ksiazka-p",
+      "category": "",
+      "firstSeen": "2027-01-01T19:50:46.417Z"
+    },
+    "p1820958746": {
+      "id": "p1820958746",
+      "title": "Gniew Miltiadesa. Wariacje narracyjne - Grzegorz Słoka",
+      "url": "https://www.empik.com/gniew-miltiadesa-grzegorz-sloka,p1820958746,ksiazka-p",
+      "category": "",
+      "firstSeen": "2027-01-01T19:50:46.417Z"
+    },
+    "p1770511190": {
+      "id": "p1770511190",
+      "title": "Śniadanie u Ttiffany'ego - Capote Truman",
+      "url": "https://www.empik.com/sniadanie-u-ttiffany-ego-capote-truman,p1770511190,ksiazka-p",
+      "category": "",
+      "firstSeen": "2027-01-01T19:50:46.417Z"
     }
   },
   "log": [
-    {
-      "at": "2026-09-08T22:39:44.001Z",
-      "total": 500,
-      "new": 0
-    },
     {
       "at": "2026-09-09T16:37:52.882Z",
       "total": 500,
@@ -22799,7 +22836,12 @@
       "at": "2027-01-01T01:23:31.764Z",
       "total": 317,
       "new": 0
+    },
+    {
+      "at": "2027-01-01T19:50:46.417Z",
+      "total": 323,
+      "new": 6
     }
   ],
-  "lastRun": "2027-01-01T01:23:31.764Z"
+  "lastRun": "2027-01-01T19:50:46.417Z"
 }

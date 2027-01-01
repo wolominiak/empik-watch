@@ -43126,15 +43126,51 @@
       "url": "https://www.taniaksiazka.pl/zeglarz-jachtowy-wyd-17-p-2274603.html",
       "category": "Sport",
       "firstSeen": "2026-12-31T19:49:53.304Z"
+    },
+    "tk2570837": {
+      "id": "tk2570837",
+      "title": "Pod kluczem",
+      "url": "https://www.taniaksiazka.pl/pod-kluczem-p-2570837.html",
+      "category": "Kryminał, sensacja, thriller",
+      "firstSeen": "2027-01-01T19:51:33.695Z"
+    },
+    "tk2570838": {
+      "id": "tk2570838",
+      "title": "Sparta",
+      "url": "https://www.taniaksiazka.pl/sparta-p-2570838.html",
+      "category": "Historia",
+      "firstSeen": "2027-01-01T19:51:33.695Z"
+    },
+    "tk902798": {
+      "id": "tk902798",
+      "title": "Stomatologia estetyczna. Smile Design estetyka zintegrowana z funkcją",
+      "url": "https://www.taniaksiazka.pl/stomatologia-estetyczna-smile-design-estetyka-zintegrowana-z-funkcja-jonathan-b-levine-p-902798.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2027-01-01T19:51:33.695Z"
+    },
+    "tk936658": {
+      "id": "tk936658",
+      "title": "Statystyka w zarządzaniu",
+      "url": "https://www.taniaksiazka.pl/statystyka-w-zarzadzaniu-jayavel-sounderpandian-p-936658.html",
+      "category": "Podręczniki akademickie",
+      "firstSeen": "2027-01-01T19:51:33.695Z"
+    },
+    "tk405852": {
+      "id": "tk405852",
+      "title": "Budowa i naprawa jachtów z laminatów",
+      "url": "https://www.taniaksiazka.pl/budowa-i-naprawa-jachtow-z-laminatow-witold-tobis-p-405852.html",
+      "category": "Sport",
+      "firstSeen": "2027-01-01T19:51:33.695Z"
+    },
+    "tk415846": {
+      "id": "tk415846",
+      "title": "Teoria żeglowania. Hydrodynamika kadłuba",
+      "url": "https://www.taniaksiazka.pl/teoria-zeglowania-hydrodynamika-kadluba-czeslaw-marchaj-p-415846.html",
+      "category": "Sport",
+      "firstSeen": "2027-01-01T19:51:33.695Z"
     }
   },
   "log": [
-    {
-      "at": "2026-09-08T22:40:28.702Z",
-      "total": 510,
-      "new": 7,
-      "failed": 0
-    },
     {
       "at": "2026-09-09T16:39:33.554Z",
       "total": 506,
@@ -44328,7 +44364,13 @@
       "total": 385,
       "new": 0,
       "failed": 0
+    },
+    {
+      "at": "2027-01-01T19:51:33.695Z",
+      "total": 391,
+      "new": 6,
+      "failed": 0
     }
   ],
-  "lastRun": "2027-01-01T01:24:03.563Z"
+  "lastRun": "2027-01-01T19:51:33.695Z"
 }
