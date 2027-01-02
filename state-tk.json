@@ -43168,15 +43168,30 @@
       "url": "https://www.taniaksiazka.pl/teoria-zeglowania-hydrodynamika-kadluba-czeslaw-marchaj-p-415846.html",
       "category": "Sport",
       "firstSeen": "2027-01-01T19:51:33.695Z"
+    },
+    "tk2028621": {
+      "id": "tk2028621",
+      "title": "Ultra. Podziemny świat włoskiego futbolu",
+      "url": "https://www.taniaksiazka.pl/ultra-podziemny-swiat-wloskiego-futbolu-tobias-jones-p-2028621.html",
+      "category": "Sport",
+      "firstSeen": "2027-01-02T18:23:21.460Z"
+    },
+    "tk2120230": {
+      "id": "tk2120230",
+      "title": "Igrzyska lekkoatletów T.14 Rzym 1960",
+      "url": "https://www.taniaksiazka.pl/igrzyska-lekkoatletow-tom-14-rzym-1960-p-2120230.html",
+      "category": "Sport",
+      "firstSeen": "2027-01-02T18:23:21.460Z"
+    },
+    "tk124511": {
+      "id": "tk124511",
+      "title": "Tradycyjne budo. Japońskie sztuki...T.2",
+      "url": "https://www.taniaksiazka.pl/tradycyjne-budo-draeger-donn-p-124511.html",
+      "category": "Sport",
+      "firstSeen": "2027-01-02T18:23:21.460Z"
     }
   },
   "log": [
-    {
-      "at": "2026-09-09T22:34:00.910Z",
-      "total": 506,
-      "new": 0,
-      "failed": 0
-    },
     {
       "at": "2026-09-10T16:25:09.898Z",
       "total": 513,
@@ -44370,7 +44385,13 @@
       "total": 391,
       "new": 0,
       "failed": 0
+    },
+    {
+      "at": "2027-01-02T18:23:21.460Z",
+      "total": 401,
+      "new": 3,
+      "failed": 0
     }
   ],
-  "lastRun": "2027-01-02T01:13:12.196Z"
+  "lastRun": "2027-01-02T18:23:21.460Z"
 }
